@@ -65,10 +65,3 @@ python3 main.py
 ```
 
 Mantén presionado el botón, habla tu consulta, suelta el botón y espera la respuesta hablada del asistente.
-
-## Roadmap
-
-- [ ] Implementación de `main.py` con el loop principal y manejo de GPIO
-- [ ] Implementación de `config.py`
-- [ ] Implementación de `utils.py` (audio, STT, TTS, integración con Claude API)
-- [ ] `requirements.txt` con las dependencias
